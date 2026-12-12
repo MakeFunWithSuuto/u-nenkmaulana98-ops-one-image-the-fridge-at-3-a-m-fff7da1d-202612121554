@@ -1,0 +1,7 @@
+{
+  "entry": "main.py",
+  "output": "/output/entry.png, 1024x1024 PNG, about 210 KB",
+  "joke": "At 3:00 a.m. the cake has lost a slice. It whistles with a halo above its head, frosting on its mouth and a sweat drop, while hiding the fork behind its back. The milk carton, stern-browed, shines a torch on it. The pickle jar and the leftovers tub watch, wide-eyed. Lettuce eyes peek from the crisper drawer.",
+  "scene": ["fridge bulb glow", "red 3:00 clock", "two glass shelves", "crisper drawer"],
+  "functions": ["background", "shelf", "bulb", "clock", "pickle_jar", "leftovers", "drawer", "cake", "hidden_fork", "milk", "beam", "write_png"]
+}
